@@ -408,7 +408,7 @@ gea whois.nic.gea
 gent whois.nic.gent
 genting whois.nic.genting
 george whois.nic.george
-gf whois.mediaserv.net
+gf whois.nic.gf
 gg whois.gg
 ggee whois.nic.ggee
 gh whois.nic.gh
@@ -684,7 +684,7 @@ moto whois.nic.moto
 motorcycles whois.nic.motorcycles
 mov whois.nic.google
 movie whois.nic.movie
-mq whois.mediaserv.net
+mq whois.nic.mq
 mr whois.nic.mr
 ms whois.nic.ms
 msd whois.nic.msd
